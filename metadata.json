@@ -1,0 +1,5 @@
+{
+  "name": "SubTracker Insights Dashboard",
+  "description": "A comprehensive dashboard for visualizing subscription habits, spending patterns, and user sentiment based on survey data.",
+  "requestFramePermissions": []
+}
